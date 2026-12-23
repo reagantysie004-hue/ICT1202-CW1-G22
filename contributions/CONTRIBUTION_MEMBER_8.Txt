@@ -1,0 +1,4 @@
+Name: Opolot prince Copeland
+Registration Number: VU-BCS-2607-2360-DAY
+Role: Input validation & Edge-Case Design
+Contribution: Defined and reviewed input validation rules and boundary/edge-case scenarios for case 22 Version D (days-late bands, invalid negative/non-numeric inputs, and first-late waiver conditions).
