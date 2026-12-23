@@ -1,0 +1,48 @@
+FLOWCHART LOGIC (text version)
+Use standard flowchart symbols when drawing the final PDF/image.
+
+ [START]
+    |
+    v
+ [Display program, SACCO, Group 22]
+    |
+    v
+ /Input instalment due/
+    |
+    v
+ <Is instalment an integer from 10,000 to 5,000,000?>
+    | NO                         | YES
+    v                            v
+ [Reject instalment; END]    /Input days late/
+                                  |
+                                  v
+                    <Is days late an integer from 0 to 365?>
+                         | NO                 | YES
+                         v                    v
+                 [Reject days; END]   /Input first late (1 or 0)/
+                                                |
+                                                v
+                                 <Is first late equal to 1 or 0?>
+                                      | NO             | YES
+                                      v                v
+                              [Reject first late; END] <Select rate by days late>
+                                                        |
+                                                        v
+                                         [Calculate penalty before waiver]
+                                                        |
+                                                        v
+                                          <Is first late payment = 1?>
+                                             | YES          | NO
+                                             v              v
+                                      [Waived=penalty] [Waived=0]
+                                      [Charged=0]      [Charged=penalty]
+                                             |              |
+                                             +------+-------+
+                                                    v
+                                      [Total = instalment + charged]
+                                                    |
+                                                    v
+                                    [Display payment slip in UGX]
+                                                    |
+                                                    v
+                                                  [END]

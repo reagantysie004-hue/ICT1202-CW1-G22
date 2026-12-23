@@ -1,0 +1,15 @@
+Name: Lugya Grace
+Registration number: VU-BBC-2607-3337-DAY
+Role: Documentation Officer
+
+Assigned contribution (work plan):
+- Organise and update the README and project documentation, including compile/run instructions and testing information.
+
+What I actually completed (member must fill this in):
+- [List only the files or work you personally completed.]
+
+My main commits (member must fill this in):
+- [Short commit ID] [Commit message]
+- [Short commit ID] [Commit message]
+
+I confirm that the work and commits listed above are my own.

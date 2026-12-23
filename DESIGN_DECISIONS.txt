@@ -1,0 +1,30 @@
+DESIGN_DECISIONS.txt
+ICT 1202 Coursework One | Group 22 | Case 22 Version D
+
+1. We chose int for money because the brief requires whole Uganda shillings.
+   We also considered float. Why: decimals are not required and integer arithmetic
+   is sufficient for the given percentage calculations.
+
+2. We chose an else-if chain for the days-late bands.
+   We also considered switch. Why: the bands are ranges, and else-if conditions
+   express range boundaries directly.
+
+3. We chose an if/else decision for the first-late waiver.
+   We also considered switch. Why: there are only two valid values (1 and 0),
+   and the condition is simple.
+
+4. We chose to validate each input immediately after reading it.
+   We also considered reading all three inputs before checking them. Why:
+   immediate validation stops processing as soon as invalid data is entered.
+
+5. We chose named constants for all input limits and penalty rates.
+   We also considered writing numeric values directly in conditions. Why:
+   named constants make the program easier to read and update.
+
+6. We chose to calculate and display the penalty before applying the waiver.
+   We also considered displaying only the amount charged. Why:
+   the required slip must show the penalty before waiver and the amount waived.
+
+7. We chose to stop without printing a payment slip after invalid input.
+   We also considered printing a partial slip. Why: the coursework guide says
+   invalid input must end the program with no slip and no total.

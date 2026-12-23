@@ -1,0 +1,15 @@
+Name: Nansubuga Frankline
+Registration number: VU-BIT-2607-4605-DAY
+Role: C Programmer
+
+Assigned contribution (work plan):
+- Help implement and review the C program, including input validation, penalty rates, waiver logic and total due.
+
+What I actually completed (member must fill this in):
+- [List only the files or work you personally completed.]
+
+My main commits (member must fill this in):
+- [Short commit ID] [Commit message]
+- [Short commit ID] [Commit message]
+
+I confirm that the work and commits listed above are my own.

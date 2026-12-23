@@ -1,0 +1,15 @@
+Name: Mbowa Solomon Mukisa
+Registration number: VU-DIT-2607-1757-DAY
+Role: Requirements Analyst
+
+Assigned contribution (work plan):
+- Review the coursework requirements; identify the inputs, processing and outputs; prepare and check the IPO table.
+
+What I actually completed (member must fill this in):
+- [List only the files or work you personally completed.]
+
+My main commits (member must fill this in):
+- [Short commit ID] [Commit message]
+- [Short commit ID] [Commit message]
+
+I confirm that the work and commits listed above are my own.

@@ -1,0 +1,15 @@
+Name: Ahabwe Joel
+Registration number: VU-DIT-2607-1604-DAY
+Role: Testing Officer
+
+Assigned contribution (work plan):
+- Run the required valid and invalid test cases, compare actual results with expected results and capture genuine screenshots.
+
+What I actually completed (member must fill this in):
+- [List only the files or work you personally completed.]
+
+My main commits (member must fill this in):
+- [Short commit ID] [Commit message]
+- [Short commit ID] [Commit message]
+
+I confirm that the work and commits listed above are my own.

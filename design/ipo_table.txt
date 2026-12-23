@@ -1,0 +1,30 @@
+INPUT-PROCESS-OUTPUT (IPO) TABLE
+ICT 1202 Coursework One | Group 22 | Case 22 Version D
+
+INPUTS
+1. Instalment due: whole number from UGX 10,000 to UGX 5,000,000.
+2. Days late: whole number from 0 to 365.
+3. First late payment: 1 = Yes; 0 = No.
+
+PROCESS
+1. Read each input and validate it immediately. If invalid, display a message naming
+   the invalid input and terminate without printing a payment slip.
+2. Select the penalty percentage:
+   - 0 days: 0%
+   - 1-7 days: 2%
+   - 8-30 days: 5%
+   - 31-90 days: 10%
+   - 91-365 days: 20%
+3. Calculate penalty before waiver = instalment due * percentage / 100.
+4. If first late payment = 1, waive the full penalty and charge zero.
+   Otherwise, charge the calculated penalty.
+5. Calculate total due = instalment due + penalty charged.
+
+OUTPUTS
+- Instalment due (UGX)
+- Penalty before waiver (UGX)
+- Amount waived (UGX)
+- Penalty charged (UGX)
+- Total due (UGX)
+
+CLIENT: SACCO | GROUP: 22

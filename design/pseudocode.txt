@@ -1,0 +1,48 @@
+START
+    DISPLAY program title, SACCO client name and Group 22
+
+    INPUT instalment due
+    IF instalment input is not a whole number OR instalment < 10000 OR instalment > 5000000
+        DISPLAY rejection message for instalment due
+        END
+    END IF
+
+    INPUT days late
+    IF days late input is not a whole number OR days late < 0 OR days late > 365
+        DISPLAY "Days late must be a whole number from 0 to 365 days."
+        END
+    END IF
+
+    INPUT first late payment (1 = yes, 0 = no)
+    IF input is not a whole number OR input is not 1 and is not 0
+        DISPLAY "Member's first late payment must be 1 or 0."
+        END
+    END IF
+
+    IF days late = 0
+        SET percentage = 0
+    ELSE IF days late <= 7
+        SET percentage = 2
+    ELSE IF days late <= 30
+        SET percentage = 5
+    ELSE IF days late <= 90
+        SET percentage = 10
+    ELSE
+        SET percentage = 20
+    END IF
+
+    SET penalty = instalment * percentage / 100
+
+    IF first late payment = 1
+        SET waived = penalty
+        SET penalty charged = 0
+    ELSE
+        SET waived = 0
+        SET penalty charged = penalty
+    END IF
+
+    SET total due = instalment + penalty charged
+
+    DISPLAY instalment, penalty before waiver, waived,
+            penalty charged and total due in UGX
+END

@@ -1,0 +1,15 @@
+Name: Atwijuka Adventino
+Registration number: VU-BSF-2607-0270-DAY
+Role: Quality Assurance and Review
+
+Assigned contribution (work plan):
+- Review the program and design against the coursework requirements, check test evidence and report errors or missing items.
+
+What I actually completed (member must fill this in):
+- [List only the files or work you personally completed.]
+
+My main commits (member must fill this in):
+- [Short commit ID] [Commit message]
+- [Short commit ID] [Commit message]
+
+I confirm that the work and commits listed above are my own.

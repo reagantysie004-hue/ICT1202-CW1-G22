@@ -1,0 +1,13 @@
+Automated local checks of the starter C program:
+Row 0: PASS (expected marker: 100000)
+Row 1: PASS (expected marker: 102000)
+Row 2: PASS (expected marker: 105000)
+Row 3: PASS (expected marker: 210000)
+Row 4: PASS (expected marker: 200000)
+Row 5: PASS (expected marker: 550000)
+Row 6: PASS (expected marker: 600000)
+Row 7: PASS (expected marker: 1000000)
+Row 8: PASS (expected marker: Days late must be a whole number)
+Row 9: PASS (expected marker: first late payment must be 1 or 0)
+
+These are development checks, not the required screenshots of each member's own run.

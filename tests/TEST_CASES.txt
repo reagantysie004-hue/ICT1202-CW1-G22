@@ -1,0 +1,11 @@
+REQUIRED TEST CASES (from Group 22 guide)
+Row 0: 100000, 0, 0 -> penalty 0; waived 0; charged 0; total 100000
+Row 1: 100000, 7, 0 -> penalty 2000; waived 0; charged 2000; total 102000
+Row 2: 100000, 8, 0 -> penalty 5000; waived 0; charged 5000; total 105000
+Row 3: 200000, 30, 0 -> penalty 10000; waived 0; charged 10000; total 210000
+Row 4: 200000, 31, 1 -> penalty 20000; waived 20000; charged 0; total 200000
+Row 5: 500000, 90, 0 -> penalty 50000; waived 0; charged 50000; total 550000
+Row 6: 500000, 91, 0 -> penalty 100000; waived 0; charged 100000; total 600000
+Row 7: 1000000, 365, 1 -> penalty 200000; waived 200000; charged 0; total 1000000
+Row 8: 150000, -1, 0 -> reject days late; no slip
+Row 9: 150000, 10, 3 -> reject first late payment; no slip
