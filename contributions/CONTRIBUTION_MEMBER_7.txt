@@ -5,8 +5,8 @@ Role: Quality Assurance and Review
 Assigned contribution (work plan):
 - Review the program and design against the coursework requirements, check test evidence and report errors or missing items.
 
-What I actually completed (member must fill this in):
-- [List only the files or work you personally completed.]
+What I actually completed:
+- Reiwed the program and deisgn
 
 My main commits (member must fill this in):
 - [Short commit ID] [Commit message]
