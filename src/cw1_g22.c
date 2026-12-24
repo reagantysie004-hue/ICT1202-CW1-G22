@@ -69,9 +69,13 @@ int main(void)
 
     printf("\n================ PAYMENT SLIP ================\n");
     printf("%-28s UGX %10d\n", "Instalment due:", instalment);
+    printf("-----------------------------------------------\n");
     printf("%-28s UGX %10d\n", "Penalty before waiver:", penalty);
+    printf("-----------------------------------------------\n");
     printf("%-28s UGX %10d\n", "Waived:", waived);
+    printf("-----------------------------------------------\n");
     printf("%-28s UGX %10d\n", "Penalty charged:", charged);
+    printf("===============================================\n");
     printf("%-28s UGX %10d\n", "TOTAL DUE:", total);
     printf("===============================================\n");
 
