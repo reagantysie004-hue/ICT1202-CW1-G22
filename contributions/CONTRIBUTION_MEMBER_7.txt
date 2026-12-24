@@ -8,7 +8,7 @@ Assigned contribution (work plan):
 What I actually completed:
 - Reiwed the program and deisgn
 
-My main commits (member must fill this in):
+My main commits
 - [Short commit ID] [Commit message]
 - [Short commit ID] [Commit message]
 
