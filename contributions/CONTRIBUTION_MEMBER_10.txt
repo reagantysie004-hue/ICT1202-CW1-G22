@@ -1,0 +1,8 @@
+Name: Marion Moto
+Registration number: VU-BIT-2607-0165-DAY
+Role: Documentation Officer
+
+Assigned contribution
+- Organise and update the README and project documentation, including compile/run instructions and testing information
+
+I confirm that the work and commits listed above are my own.
