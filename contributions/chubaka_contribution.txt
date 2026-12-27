@@ -1,0 +1,11 @@
+**Name:** Chubaka Simeon Byenda  
+**Registration Number:** VU-BIT-2607-3658-DAY  
+**Role:** Quality Assurance and Review
+
+**Contribution Notes – Pseudocode**
+
+- Reviewed the pseudocode against the coursework requirements.
+- Checked the logical flow of inputs, validation and penalty calculations.
+- Verified the penalty percentages and first-time late-payment waiver conditions.
+- Suggested corrections to improve clarity, accuracy and consistency.
+- Ensured the pseudocode provided a reliable guide for C program implementation.
