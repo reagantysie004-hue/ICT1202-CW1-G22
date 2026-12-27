@@ -59,7 +59,7 @@ START
     END IF
 
     // CALCULATE PENALTY
-    SET penalty = instalment_due * percentage / 100
+    SET penalty = (instalment_due * percentage) / 100
 
     // APPLY PENALTY WAIVER
     IF first_late_payment = 1 THEN
