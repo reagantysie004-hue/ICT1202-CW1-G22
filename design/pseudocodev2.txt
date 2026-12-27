@@ -1,0 +1,87 @@
+
+START
+
+    DISPLAY "SACCO LATE-REPAYMENT PENALTY CALCULATOR"
+    DISPLAY "SACCO CLIENT: [SACCO CLIENT NAME]"
+    DISPLAY "GROUP 22"
+
+    // INPUT INSTALMENT DUE
+    INPUT instalment_due
+
+    IF instalment_due IS NOT A WHOLE NUMBER OR
+       instalment_due < 10000 OR
+       instalment_due > 5000000 THEN
+
+        DISPLAY "Invalid instalment. Enter an amount between UGX 10,000 and UGX 5,000,000."
+        END
+
+    END IF
+
+    // INPUT DAYS LATE
+    INPUT days_late
+
+    IF days_late IS NOT A WHOLE NUMBER OR
+       days_late < 0 OR
+       days_late > 365 THEN
+
+        DISPLAY "Days late must be a whole number from 0 to 365 days."
+        END
+
+    END IF
+
+    // INPUT FIRST LATE PAYMENT STATUS
+    INPUT first_late_payment
+
+    IF first_late_payment IS NOT A WHOLE NUMBER OR
+       (first_late_payment != 1 AND first_late_payment != 0) THEN
+
+        DISPLAY "Member's first late payment must be 1 or 0."
+        END
+
+    END IF
+
+    // DETERMINE PENALTY PERCENTAGE
+    IF days_late = 0 THEN
+        SET percentage = 0
+
+    ELSE IF days_late <= 7 THEN
+        SET percentage = 2
+
+    ELSE IF days_late <= 30 THEN
+        SET percentage = 5
+
+    ELSE IF days_late <= 90 THEN
+        SET percentage = 10
+
+    ELSE
+        SET percentage = 20
+
+    END IF
+
+    // CALCULATE PENALTY
+    SET penalty = instalment_due * percentage / 100
+
+    // APPLY PENALTY WAIVER
+    IF first_late_payment = 1 THEN
+
+        SET waived = penalty
+        SET penalty_charged = 0
+
+    ELSE
+
+        SET waived = 0
+        SET penalty_charged = penalty
+
+    END IF
+
+    // CALCULATE TOTAL AMOUNT DUE
+    SET total_due = instalment_due + penalty_charged
+
+    // DISPLAY RESULTS
+    DISPLAY "Instalment Due: UGX ", instalment_due
+    DISPLAY "Penalty Before Waiver: UGX ", penalty
+    DISPLAY "Waived Amount: UGX ", waived
+    DISPLAY "Penalty Charged: UGX ", penalty_charged
+    DISPLAY "Total Amount Due: UGX ", total_due
+
+END
