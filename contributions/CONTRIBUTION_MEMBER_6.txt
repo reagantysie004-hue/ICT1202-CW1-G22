@@ -6,10 +6,10 @@ Assigned contribution (work plan):
 - Organise and update the README and project documentation, including compile/run instructions and testing information.
 
 What I actually completed (member must fill this in):
-- [List only the files or work you personally completed.]
+i run the tests and made the documentation to prove that the program runns smoothly of the SACCO calculator
 
 My main commits (member must fill this in):
-- [Short commit ID] [Commit message]
-- [Short commit ID] [Commit message]
+- Commit ID: e78ab00 message: add cw1-g22.exe and tests zip 
+
 
 I confirm that the work and commits listed above are my own.
