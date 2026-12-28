@@ -10,6 +10,7 @@ Ran all tests and captured screenshots for results proof
 
 My main commits.
 b795863, Add test results 0-9
+24d8f05, Add test screenshots 0-9
 
 
 I confirm that the work and commits listed above are my own.
