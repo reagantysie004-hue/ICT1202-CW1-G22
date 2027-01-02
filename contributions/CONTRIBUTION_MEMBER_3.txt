@@ -6,10 +6,10 @@ Assigned contribution (work plan):
 - Prepare and check the flowchart showing input validation, penalty bands, waiver decision and total due.
 
 What I actually completed (member must fill this in):
-- [List only the files or work you personally completed.]
+- I designed the flowchart section showing the input , processing and output 
 
 My main commits (member must fill this in):
-- [Short commit ID] [Commit message]
-- [Short commit ID] [Commit message]
+- 968b9c2
+- 96ac6fb
 
 I confirm that the work and commits listed above are my own.
